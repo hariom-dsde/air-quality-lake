@@ -398,3 +398,4 @@ timestamp,location,temperature_c,humidity_pct,official_aqi,pm10_level,pm25_level
 2026-12-11T08:57:56.503253,Bengaluru,29.4,19,85,13.4,12.3
 2026-12-12T05:21:38.102202,Bengaluru,25.8,23,92,27.9,25.3
 2026-12-12T21:44:09.875338,Bengaluru,17.8,85,92,43.1,41.4
+2026-12-13T12:08:29.007424,Bengaluru,27.6,45,93,21.5,20.0
