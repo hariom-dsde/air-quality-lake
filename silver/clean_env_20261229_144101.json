@@ -1,0 +1,9 @@
+{
+    "timestamp": "2026-12-29T14:41:01.305924",
+    "location": "Bengaluru",
+    "temperature_c": 23.0,
+    "humidity_pct": 77,
+    "official_aqi": 61,
+    "pm10_level": 11.6,
+    "pm25_level": 10.9
+}
