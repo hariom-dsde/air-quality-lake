@@ -1,0 +1,16 @@
+{
+    "raw_timestamp": "2026-12-31T23:14:27.659589",
+    "air_quality": {
+        "time": "2026-12-31T23:00",
+        "interval": 3600,
+        "us_aqi": 54,
+        "pm10": 25.3,
+        "pm2_5": 23.8
+    },
+    "weather": {
+        "time": "2026-12-31T23:00",
+        "interval": 900,
+        "temperature_2m": 17.8,
+        "relative_humidity_2m": 90
+    }
+}
